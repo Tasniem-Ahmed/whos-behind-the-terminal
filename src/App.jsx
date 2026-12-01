@@ -1006,82 +1006,138 @@ export default function App() {
           </div>
         </section>
 
-        {/* SKILLS SECTION */}
-        <section id="skills" className="section-container skills-section">
-          <div className="section-header">
-            <span className="section-label">CAPABILITIES</span>
-            <h2 className="section-title">Skills & Technical Competencies</h2>
-            <p className="section-description">
-              Verified skills built through university coursework, laboratory evaluations, and technical certifications.
-            </p>
-          </div>
+      
+{/* SKILLS SECTION */}
+<section id="skills" className="section-container skills-section">
+  <div className="section-header">
+    <span className="section-label">CAPABILITIES</span>
+    <h2 className="section-title">Skills & Technical Competencies</h2>
+    <p className="section-description">
+      Verified skills built through university coursework, laboratory evaluations, and technical certifications.
+    </p>
+  </div>
 
-          <div className="skills-grid">
-            <div className="skill-category-card">
-              <div className="skill-category-header">
-                <div className="icon-box">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-                </div>
-                <h3>Frontend Development</h3>
-              </div>
-              <div className="skills-tag-cloud">
-                {['HTML5', 'CSS3', 'JavaScript', 'Responsive Web Design', 'Git & GitHub'].map((skill, i) => (
-                  <span key={i} className="skill-chip">
-                    {skill}
-                  </span>
-                ))}
-              </div>
-            </div>
+  <div className="skills-grid">
 
-            <div className="skill-category-card">
-              <div className="skill-category-header">
-                <div className="icon-box icon-security">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-                </div>
-                <h3>Cybersecurity</h3>
-              </div>
-              <div className="skills-tag-cloud">
-                {[
-                  'Linux Fundamentals',
-                  'Networking Fundamentals',
-                  'Nmap',
-                  'OSINT',
-                  'Web Security Fundamentals',
-                  'Vulnerability Assessment',
-                  'Penetration Testing Fundamentals',
-                ].map((skill, i) => (
-                  <span key={i} className="skill-chip skill-chip-sec">
-                    {skill}
-                  </span>
-                ))}
-              </div>
-            </div>
+    {/* Frontend Development */}
+    <div className="skill-category-card">
+      <div className="skill-category-header">
+        <div className="icon-box">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+            <polyline points="16 18 22 12 16 6"></polyline>
+            <polyline points="8 6 2 12 8 18"></polyline>
+          </svg>
+        </div>
+        <h3>Frontend Development</h3>
+      </div>
 
-            <div className="skill-category-card">
-              <div className="skill-category-header">
-                <div className="icon-box icon-network">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
-                </div>
-                <h3>Networking</h3>
-              </div>
-              <div className="skills-tag-cloud">
-                {[
-                  'TCP/IP',
-                  'DNS',
-                  'ARP',
-                  'ICMP',
-                  'TCP/UDP',
-                  'Ports & Services',
-                  'Cisco Packet Tracer',
-                ].map((skill, i) => (
-                  <span key={i} className="skill-chip skill-chip-net">
-                    {skill}
-                  </span>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
+      <div className="skills-tag-cloud">
+        {[
+          'HTML5',
+          'CSS3',
+          'JavaScript',
+          'React Fundamentals',
+          'Tailwind CSS',
+          'Responsive Web Design',
+        ].map((skill, i) => (
+          <span key={i} className="skill-chip">
+            {skill}
+          </span>
+        ))}
+      </div>
+    </div>
+
+    {/* Cybersecurity */}
+    <div className="skill-category-card">
+      <div className="skill-category-header">
+        <div className="icon-box icon-security">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+        </div>
+        <h3>Cybersecurity</h3>
+      </div>
+
+      <div className="skills-tag-cloud">
+        {[
+          'Linux Fundamentals',
+          'Networking Fundamentals',
+          'OSINT',
+          'Web Security Fundamentals',
+          'Vulnerability Assessment',
+          'Penetration Testing Fundamentals',
+        ].map((skill, i) => (
+          <span key={i} className="skill-chip skill-chip-sec">
+            {skill}
+          </span>
+        ))}
+      </div>
+    </div>
+
+    {/* Networking */}
+    <div className="skill-category-card">
+      <div className="skill-category-header">
+        <div className="icon-box icon-network">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+        </div>
+        <h3>Networking</h3>
+      </div>
+
+      <div className="skills-tag-cloud">
+        {[
+          'TCP/IP',
+          'DNS',
+          'ARP',
+          'ICMP',
+          'TCP/UDP',
+          'Ports & Services',
+          'VLANs',
+          'DHCP',
+          'Routing & Switching',
+          'Wireless LAN (WLC)',
+        ].map((skill, i) => (
+          <span key={i} className="skill-chip skill-chip-net">
+            {skill}
+          </span>
+        ))}
+      </div>
+    </div>
+
+    {/* Tools & Platforms */}
+    <div className="skill-category-card">
+      <div className="skill-category-header">
+        <div className="icon-box">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <path d="M7 9l3 3-3 3"></path>
+            <line x1="13" y1="15" x2="17" y2="15"></line>
+          </svg>
+        </div>
+        <h3>Tools & Platforms</h3>
+      </div>
+
+      <div className="skills-tag-cloud">
+        {[
+          'Git',
+          'GitHub',
+          'Nmap',
+          'Cisco Packet Tracer',
+          'PNETLab',
+          'Linux',
+        ].map((tool, i) => (
+          <span key={i} className="skill-chip">
+            {tool}
+          </span>
+        ))}
+      </div>
+    </div>
+
+  </div>
+</section>
 
         {/* CERTIFICATIONS SECTION */}
         <section id="certifications" className="section-container certs-section">
